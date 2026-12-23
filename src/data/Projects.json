@@ -1,5 +1,24 @@
 [
   {
+    "title": "BrutalKit — A Neo-Brutalist Portfolio Builder",
+    "description": "A free, customizable portfolio builder designed to help developers, designers, and creatives create and publish distinctive personal portfolios without starting from scratch. Built with Next.js, TypeScript, Tailwind CSS, and Supabase, BrutalKit features a visual editor with flexible section management, design customization, live desktop and mobile previews, and persistent draft saving. It also includes authentication, portfolio publishing, image storage, undo/redo, and version history. Developed through an AI-assisted, vibe-coding workflow, with a focus on maintainable architecture, responsive design, and a polished user experience.",
+    "thumbnail_link": "https://res.cloudinary.com/dvdpkvkj2/image/upload/v1798035273/BrutalKit.png",
+    "tech_stack": [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Zod",
+      "Vitest",
+      "React Testing Library"
+    ],
+    "project_url": "https://github.com/markskwid/BrutalKit",
+    "source_code": "https://github.com/markskwid/BrutalKit",
+    "status": "Ongoing"
+  },
+  {
     "title": "Vibe-Commerce: A Headless Shopify Store Built with Codex",
     "description": "A modern headless eCommerce experience vibe-coded with Codex and built with Next.js and Shopify. Powered by GraphQL, Sanity, Zod, and Klaviyo for commerce, content management, data validation, and newsletter subscriptions. Tailwind CSS, shadcn/ui, Motion.dev, and Embla Carousel deliver a polished and interactive storefront. A showcase of modern frontend architecture, headless commerce, and AI-assisted development.",
     "thumbnail_link": "https://res.cloudinary.com/dvdpkvkj2/image/upload/v1788007916/Screenshot_2026-08-29_205124_jqg9dz.png",
@@ -16,8 +35,7 @@
       "Motion"
     ],
     "project_url": "https://github.com/markskwid/headless-shopify-vibe",
-    "source_code": "https://github.com/markskwid/headless-shopify-vibe",
-    "status": "Ongoing"
+    "source_code": "https://github.com/markskwid/headless-shopify-vibe"
   },
   {
     "title": "Shopify Headless",

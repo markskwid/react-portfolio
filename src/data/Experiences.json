@@ -1,15 +1,5 @@
 [
   {
-    "company": "Advisor Evolved",
-    "company_website": "https://advisorevolved.com/",
-    "job_position": "WordPress Developer (Part-time)",
-    "job_description": "I supported the development and maintenance of WordPress websites by implementing structured data (schema markup) to enhance SEO and configuring plugins to ensure proper site functionality. I reviewed and resolved layout and spacing issues to improve UI consistency and user experience, while adjusting page designs using Beaver Builder. Additionally, I ensured responsive behavior across different screen sizes to deliver a seamless experience on all devices.",
-    "start_date": "Mar",
-    "end_date": "Jul 2026",
-    "tech_stack": ["HTML/CSS", "WordPress", "SEO"],
-    "projects": []
-  },
-  {
     "company": "Always Open Commerce",
     "company_website": "https://alwaysopencommerce.com",
     "job_position": "Web Developer",
@@ -95,8 +85,24 @@
         "url": "https://venabulum.com",
         "type": "project",
         "stack": "BigCommerce"
+      },
+      {
+        "name": "MyAashis",
+        "url": "https://myaashis.com",
+        "type": "project",
+        "stack": "BigCommerce"
       }
     ]
+  },
+  {
+    "company": "Advisor Evolved",
+    "company_website": "https://advisorevolved.com/",
+    "job_position": "WordPress Developer (Part-time)",
+    "job_description": "I supported the development and maintenance of WordPress websites by implementing structured data (schema markup) to enhance SEO and configuring plugins to ensure proper site functionality. I reviewed and resolved layout and spacing issues to improve UI consistency and user experience, while adjusting page designs using Beaver Builder. Additionally, I ensured responsive behavior across different screen sizes to deliver a seamless experience on all devices.",
+    "start_date": "Mar",
+    "end_date": "Jul 2026",
+    "tech_stack": ["HTML/CSS", "WordPress", "SEO"],
+    "projects": []
   },
   {
     "company": "Accenture",
