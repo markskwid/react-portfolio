@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { animate } from "motion/mini";
 import About from "../components/About";
 import Experience from "../components/Experience";
 import Header from "../components/Header";
@@ -7,7 +8,52 @@ import Projects from "../components/Projects";
 export default function Homepage() {
   const refs = useRef([]);
   const spotlightRef = useRef(null);
+  const entrancePlayed = useRef(false);
   const [activeSection, setActiveSection] = useState("");
+
+  useEffect(() => {
+    if (entrancePlayed.current) return;
+
+    let frame;
+    let animations = [];
+    const playEntrance = () => {
+      if (entrancePlayed.current) return;
+      entrancePlayed.current = true;
+      if (window.__entranceFallbackShown) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.remove("entrance-pending");
+        return;
+      }
+
+      frame = window.requestAnimationFrame(() => {
+        const groups = Array.from(document.querySelectorAll("[data-entrance]")).filter(
+          (element) => {
+            const rect = element.getBoundingClientRect();
+            return rect.top < window.innerHeight && rect.bottom > 0;
+          }
+        );
+        animations = groups.map((element, index) =>
+          animate(
+            element,
+            { opacity: [0, 1], transform: ["translateY(30px)", "translateY(0px)"] },
+            { duration: 0.7, delay: index * 0.09, ease: [0.22, 1, 0.36, 1], fill: "both" }
+          )
+        );
+        document.documentElement.classList.remove("entrance-pending");
+      });
+    };
+
+    if (document.readyState === "complete") playEntrance();
+    else window.addEventListener("load", playEntrance, { once: true });
+
+    return () => {
+      window.removeEventListener("load", playEntrance);
+      if (frame) window.cancelAnimationFrame(frame);
+      animations.forEach((animation) => animation.cancel());
+      document.documentElement.classList.remove("entrance-pending");
+      entrancePlayed.current = false;
+    };
+  }, []);
 
   useEffect(() => {
     const spotlight = spotlightRef.current;

@@ -3,6 +3,17 @@
 
 <head>
   <meta charset="UTF-8" />
+  <script>
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("entrance-pending");
+      window.setTimeout(() => {
+        if (document.documentElement.classList.contains("entrance-pending")) {
+          window.__entranceFallbackShown = true;
+          document.documentElement.classList.remove("entrance-pending");
+        }
+      }, 4000);
+    }
+  </script>
   <meta name="google-site-verification" content="vtkskciHFxZRrAN1NUqfLszYWqZkS62qDYZsMiYWXxc" />
   <link rel="canonical" href="https://markskwid.github.io/react-portfolio/" />
   <link rel="alternate" hreflang="en-ph" href="https://markskwid.github.io/react-portfolio/" />

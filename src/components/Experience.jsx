@@ -10,6 +10,7 @@ const Experience = forwardRef((props, ref) => {
       className="mb-10"
       ref={ref}
       data-section="experience"
+      data-entrance
     >
       <h2 className="sr-only">
         Professional Experience as a Shopify and Front-End Developer

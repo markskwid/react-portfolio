@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
+    "motion": "^15.0.3",
     "preact": "^10.26.9",
     "react-icons": "^5.5.0",
     "tailwindcss": "^4.1.11"

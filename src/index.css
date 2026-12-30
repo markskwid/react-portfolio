@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+.entrance-pending [data-entrance] {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
 :root {
   font-family: Inter, sans-serif;
   font-feature-settings: "liga" 1, "calt" 1, 'cv11':1 ;

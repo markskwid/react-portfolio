@@ -11,16 +11,17 @@ export default function Header({ activeSection }) {
   return (
     <header className="lg:sticky lg:top-0 lg:flex lg:flex-col lg:justify-between lg:max-h-screen lg:h-screen lg:py-24 mb-10 lg:mb-0">
       <div>
-        <h1 className="text-5xl font-bold">Mark Ponce</h1>
-        <h2 className="text-xl capitalize font-normal mt-4">
+        <h1 data-entrance className="text-5xl font-bold">Mark Ponce</h1>
+        <h2 data-entrance className="text-xl capitalize font-normal mt-4">
           Front-end Developer
         </h2>
-        <p className="mt-5 text-sm text-muted max-w-sm">
+        <p data-entrance className="mt-5 text-sm text-muted max-w-sm">
           I build eCommerce storefronts with Shopify, BigCommerce, and
           WooCommerce.
         </p>
 
         <nav
+          data-entrance
           role="navigation"
           aria-label="Main navigation"
           className="nav-header mt-12"
@@ -48,7 +49,7 @@ export default function Header({ activeSection }) {
         </nav>
       </div>
 
-      <div className="overflow-hidden mt-10 lg:mt-0">
+      <div data-entrance className="overflow-hidden mt-10 lg:mt-0">
         <ul className="m-0 p-0 w-full text-muted space-x-5">
           <li className="inline-block group">
             <a
